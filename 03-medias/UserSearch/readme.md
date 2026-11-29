@@ -78,7 +78,7 @@ Se prueba romper la sintaxis SQL con una comilla simple:
 http://172.18.0.2/?user=admin'
 ```
 
-![pagina](./images/admin'.png)
+![pagina](./images/admiin.png)
 
 Resultado: la página deja de devolver el resultado de `admin` (la consulta se rompe), confirmando que el input se concatena directamente en la query sin sanitizar.
 
